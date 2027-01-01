@@ -3,3 +3,4 @@ def display_employee():
     print("Employee ID: 101")
     print("Employee Name: Arun")
     print("Department: Development")
+    print("HI")
